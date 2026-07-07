@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Countdown using setInterval</title>
+  </head>
+
+  <body>
+    <h1>Open Console (F12)</h1>
+
+    <script>
+      let count = 3;
+
+      let timer = setInterval(function () {
+        if (count > 0) {
+          console.log(count);
+
+          count--;
+        } else {
+          console.log("Go!");
+
+          clearInterval(timer);
+        }
+      }, 1000);
+    </script>
+  </body>
+</html>

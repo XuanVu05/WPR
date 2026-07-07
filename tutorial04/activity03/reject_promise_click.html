@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reject Promise Click</title>
+  </head>
+  <body>
+    <h1>Reject Promise with Button Click</h1>
+
+    <div id="message"></div>
+    <br />
+
+    <button id="cancelBtn">Cancel Promise</button>
+
+    <script>
+      const message = document.getElementById("message");
+      const button = document.getElementById("cancelBtn");
+
+      let count = 5;
+      let timer;
+      let rejectPromise;
+
+      // Create Promise
+      const promise = new Promise((resolve, reject) => {
+        rejectPromise = reject;
+
+        // Show first message immediately
+        message.textContent = `Promise resolved in ${count} seconds`;
+
+        timer = setInterval(() => {
+          count--;
+
+          if (count > 0) {
+            message.textContent = `Promise resolved in ${count} seconds`;
+          } else {
+            clearInterval(timer);
+            resolve();
+          }
+        }, 1000);
+      });
+
+      // If Promise succeeds
+      promise.then(() => {
+        message.textContent = "Promise has resolved";
+
+        button.disabled = true;
+      });
+
+      // If Promise fails
+      promise.catch(() => {
+        message.textContent = "Promise has failed to resolve";
+
+        button.disabled = true;
+      });
+
+      // Button click → reject Promise
+      button.addEventListener("click", () => {
+        clearInterval(timer);
+
+        rejectPromise();
+      });
+    </script>
+  </body>
+</html>

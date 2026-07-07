@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Promise</title>
+  </head>
+  <body>
+    <h1>Simple Promise Example</h1>
+
+    <script>
+      // Create Promise
+      const promiseOne = new Promise(function (resolve, reject) {
+        setTimeout(function () {
+          resolve("promise one is done!");
+        }, 5000);
+      });
+
+      // Method 1: Promise chaining
+      promiseOne.then(function (result) {
+        console.log("Using .then():");
+
+        console.log(result);
+      });
+
+      // Method 2: Async/Await
+      async function runPromise() {
+        let result = await promiseOne;
+
+        console.log("Using async/await:");
+
+        console.log(result);
+      }
+
+      runPromise();
+    </script>
+  </body>
+</html>

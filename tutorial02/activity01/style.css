@@ -1,0 +1,29 @@
+body {
+  background-color: black;
+}
+.frame {
+  width: 320px;
+  height: 220px;
+  background-color: #3b3b3b;
+  margin: 30px auto;
+  position: relative;
+}
+
+.flag {
+  width: 230px;
+  height: 135px;
+  background-color: white;
+  position: absolute;
+  top: 42px;
+  left: 45px;
+}
+
+.sun {
+  width: 75px;
+  height: 75px;
+  background-color: red;
+  border-radius: 50%;
+  position: absolute;
+  top: 30px;
+  left: 77px;
+}

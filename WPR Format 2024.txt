@@ -1,0 +1,8 @@
+thi 90p
+1. mcq 3d
+2. tl dài code 7d
+html css (tut1 tut2 cho image => html css) (1d)
+dom => giống bài xltoan học a b c => ng dùng nhập a b c giống tut 3 giống bài game con thỏ thay đổi hình ảnh giống bài 6 tut 2 nch là phép toán (1,5d)
+viết api => fetch api (tut5 tut6, mỗi dạng 1d)(2d)
+viết api nhma api thao tác với db hoặc query (tut9 act2 act3) (1,5d)
+react (1d)

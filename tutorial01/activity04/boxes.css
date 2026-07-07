@@ -1,0 +1,12 @@
+.outer-box {
+  background-color: teal;
+  padding: 50px;
+  display: inline-block;
+}
+
+.inner-box {
+  width: 200px;
+  height: 200px;
+  background-color: salmon;
+  border: 50px solid pink;
+}
